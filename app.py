@@ -12,6 +12,7 @@ from components.logger import handler_log
 # Routes
 from routes.healthy import api as healthy
 from routes.analyze import api as analize
+from routes.create_look import api as create_look
 
 def handle_app():
 
@@ -36,6 +37,8 @@ def handle_app():
     api.add_namespace(healthy)
 
     api.add_namespace(analize)
+
+    api.add_namespace(create_look)
 
     app.register_blueprint(main_route)
 
