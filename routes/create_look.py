@@ -12,5 +12,4 @@ class AnalizeResource(Resource):
 
         data = request.get_json()
         description = data.get("description")
-        data_analyzed, status_code = generate_look(description)
-        return data_analyzed, status_code
+        return generate_look(description)
